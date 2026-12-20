@@ -1,0 +1,318 @@
+[
+ {
+  "sourceId": "cmxd7c6y0000708l06qqkbfrh",
+  "title": "Curier - 14000 lei + bonusuri",
+  "category": [
+   "DELIVERY_COURIER"
+  ],
+  "salary": [
+   {
+    "min": 14000,
+    "max": null,
+    "period": "month"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7c71y000808l06ob58ibw",
+  "title": "Курьер - 14000 лей + бонусы",
+  "category": [
+   "DELIVERY_COURIER"
+  ],
+  "salary": [
+   {
+    "min": 14000,
+    "max": null,
+    "period": "month"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7c7uv000g08l0yag5y8g7",
+  "title": "Bucătari | Cofetari | Patiseri (Ciocana)",
+  "category": [
+   "COOK",
+   "FOOD_PRODUCTION"
+  ]
+ },
+ {
+  "sourceId": "cmxd7c96t000v08l0n47s7ti1",
+  "title": "Maistru (producere lactate)",
+  "category": [
+   "FOOD_PRODUCTION"
+  ]
+ },
+ {
+  "sourceId": "cmxd7ehdq000208jsfvl5z7t7",
+  "title": "Бариста (неделя через неделю) 600 лей в день / Barista (o săptămână / peste o săptămână) 600 lei/zi",
+  "category": [
+   "BARISTA"
+  ],
+  "salary": [
+   {
+    "min": 600,
+    "max": 600,
+    "period": "day"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7eid6000c08jszu23a8g3",
+  "title": "Агент в кондитерский цех 750–1500 лей за выход",
+  "category": [
+   "FOOD_PRODUCTION"
+  ],
+  "salary": [
+   {
+    "min": 750,
+    "max": 1500,
+    "period": "shift"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7eih3000d08jslco3nn80",
+  "title": "Администратор 750–1500 лей за выход",
+  "category": [
+   "RESTAURANT_MANAGER"
+  ],
+  "salary": [
+   {
+    "min": 750,
+    "max": 1500,
+    "period": "shift"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7eil0000e08jsdf7ohwja",
+  "title": "Бармен 750–1500 лей за выход",
+  "category": [
+   "BARTENDER"
+  ],
+  "salary": [
+   {
+    "min": 750,
+    "max": 1500,
+    "period": "shift"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7eip2000f08jsiyslofy9",
+  "title": "Грильщик  750–1500 лей за выход",
+  "category": [
+   "COOK"
+  ],
+  "salary": [
+   {
+    "min": 750,
+    "max": 1500,
+    "period": "shift"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7eit0000g08jsmnlr8985",
+  "title": "Помощник повара 750–1500 лей за выход",
+  "category": [
+   "COOK"
+  ],
+  "salary": [
+   {
+    "min": 750,
+    "max": 1500,
+    "period": "shift"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7eiww000h08jsp39tu2c8",
+  "title": "Повар 750–1500 лей за выход",
+  "category": [
+   "COOK"
+  ],
+  "salary": [
+   {
+    "min": 750,
+    "max": 1500,
+    "period": "shift"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7ejo4000p08jseuywwv72",
+  "title": "Operator call-centru",
+  "category": [
+   "OTHER"
+  ],
+  "salary": [
+   {
+    "min": 700,
+    "max": null,
+    "period": "day"
+   },
+   {
+    "min": 11000,
+    "max": 14000,
+    "period": "month"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7eksw001008jsjik8q58i",
+  "title": "Bucătar Service Line (cu experiență 2/2; 12:00-22:30)",
+  "category": [
+   "COOK"
+  ]
+ },
+ {
+  "sourceId": "cmxd7elm0001908jslmng66kr",
+  "title": "Bucatar cu experienta Buiucani",
+  "category": [
+   "COOK"
+  ]
+ },
+ {
+  "sourceId": "cmxd7gnd3001s08jseseazq19",
+  "title": "Bucătar (Rîșcani)",
+  "category": [
+   "COOK"
+  ],
+  "salary": [
+   {
+    "min": 13000,
+    "max": null,
+    "period": "month"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7gngy001t08jsr65rfilb",
+  "title": "Casier/ă Centru",
+  "category": [
+   "CASHIER"
+  ],
+  "salary": [
+   {
+    "min": 12000,
+    "max": null,
+    "period": "month"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7gnoq001v08js0k780tob",
+  "title": "Curier cu mașina personală",
+  "category": [
+   "DELIVERY_COURIER"
+  ]
+ },
+ {
+  "sourceId": "cmxd7go2a001z08jsvo2plyju",
+  "title": "Modelator de aluat în noapte (Stăuceni)",
+  "category": [
+   "FOOD_PRODUCTION"
+  ]
+ },
+ {
+  "sourceId": "cmxd7gpms002f08jskquuuzvg",
+  "title": "Официант / Chelner",
+  "category": [
+   "WAITER"
+  ]
+ },
+ {
+  "sourceId": "cmxd7j1qk003e08jswhzc5fly",
+  "title": "Кассир-бариста | Barista-casier",
+  "category": [
+   "BARISTA"
+  ]
+ },
+ {
+  "sourceId": "cmxd7j24d003i08jseljtqrks",
+  "title": "Супервайзер",
+  "category": [
+   "HOST_HOSTESS",
+   "OTHER"
+  ]
+ },
+ {
+  "sourceId": "cmxd7j2o1003o08js282fx6fl",
+  "title": "Tehnolog – industria alimentară fil. Cupcini",
+  "category": [
+   "FOOD_PRODUCTION"
+  ],
+  "salary": [
+   {
+    "min": 15000,
+    "max": 15000,
+    "period": "month"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7j6qm003t08jsj2387xn6",
+  "title": "Manager aprovizionare și distribuție depozit",
+  "category": [
+   "OTHER"
+  ],
+  "salary": [
+   {
+    "min": 15000,
+    "max": 15000,
+    "period": "month"
+   }
+  ]
+ },
+ {
+  "sourceId": "cmxd7j74a003x08js1vtlcd8e",
+  "title": "Patiser/ă produse foietaj",
+  "category": [
+   "FOOD_PRODUCTION",
+   "COOK"
+  ]
+ },
+ {
+  "sourceId": "cmxd7j7c5003z08jsdy5jd72b",
+  "title": "Manager operațional Granier",
+  "category": [
+   "RESTAURANT_MANAGER"
+  ]
+ },
+ {
+  "sourceId": "cmxd7j83v004608jsz9aaubie",
+  "title": "Bucătar / Bucătăreasă Renée Brunch",
+  "category": [
+   "COOK"
+  ]
+ },
+ {
+  "sourceId": "cmxd7j8ll004b08js3hmgb7hu",
+  "title": "Bucatari in sectorul Buiucani",
+  "category": [
+   "COOK"
+  ]
+ },
+ {
+  "sourceId": "cmxd7lg6p005308jsmeivoyde",
+  "title": "Contabil/ă",
+  "category": [
+   "OTHER"
+  ]
+ },
+ {
+  "sourceId": "cmxd7lgge005608js5cszuw6a",
+  "title": "Sales Manager",
+  "category": [
+   "OTHER"
+  ]
+ },
+ {
+  "sourceId": "cmxd7lgka005708jsuzgke5q1",
+  "title": "Chelner - Restaurant Arome Locale",
+  "category": [
+   "WAITER"
+  ]
+ }
+]

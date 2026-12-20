@@ -1,0 +1,20 @@
+[
+  { "query": "работа с кофе", "relevant": ["BARISTA"] },
+  { "query": "barista", "relevant": ["BARISTA"] },
+  { "query": "наливать коктейли за стойкой", "relevant": ["BARTENDER"] },
+  { "query": "barman", "relevant": ["BARTENDER"] },
+  { "query": "официант без опыта", "relevant": ["WAITER"] },
+  { "query": "chelner", "relevant": ["WAITER"] },
+  { "query": "готовить суши и роллы", "relevant": ["COOK", "CHEF", "SOUS_CHEF"] },
+  { "query": "bucătar", "relevant": ["COOK", "CHEF", "SOUS_CHEF"] },
+  { "query": "bucătar", "city": "Bălți", "relevant": ["COOK", "CHEF", "SOUS_CHEF"] },
+  { "query": "line cook", "relevant": ["COOK", "CHEF", "SOUS_CHEF"] },
+  { "query": "кондитер, выпечка", "relevant": ["FOOD_PRODUCTION", "COOK"] },
+  { "query": "управляющий рестораном", "relevant": ["RESTAURANT_MANAGER"] },
+  { "query": "lucru la hotel, cameristă", "relevant": ["HOTEL_STAFF", "CLEANER"] },
+  { "query": "уборка помещений", "relevant": ["CLEANER", "HOTEL_STAFF"] },
+  { "query": "мойщик посуды", "relevant": ["DISHWASHER", "CLEANER"] },
+  { "query": "доставка еды на своей машине", "relevant": ["DELIVERY_COURIER"] },
+  { "query": "casier", "relevant": ["CASHIER"] },
+  { "query": "встречать гостей у входа", "relevant": ["HOST_HOSTESS", "WAITER"] }
+]
