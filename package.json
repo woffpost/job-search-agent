@@ -1,0 +1,32 @@
+{
+  "name": "job-search-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source AI job search: LLM extraction, hybrid search (pgvector + full-text), MCP server and a matching agent with evals.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "db:migrate": "tsx --env-file-if-exists=.env scripts/migrate.ts",
+    "ingest": "tsx --env-file-if-exists=.env scripts/ingest.ts",
+    "worker": "tsx --env-file-if-exists=.env src/ingest/worker.ts",
+    "mcp": "tsx --env-file-if-exists=.env src/mcp/server.ts",
+    "try": "tsx --env-file-if-exists=.env scripts/try.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ai": "^7.1.15",
+    "pg": "^8.23.1",
+    "pg-boss": "^12.43.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
