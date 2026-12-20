@@ -6,7 +6,7 @@ const FEED_URL = "https://horecajob.md/api/feed/jobs";
 /** A raw posting exactly as the feed returns it. Fields that can be missing are optional. */
 export type HorecajobPosting = {
   title: string;
-  description: string; // often an empty string
+  description: string; // plain text, RO or RU, ~500 chars
   datePosted: string;
   validThrough?: string;
   url: string;

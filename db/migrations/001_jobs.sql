@@ -16,8 +16,8 @@ CREATE TABLE IF NOT EXISTS jobs (
   source_id    text        NOT NULL,
   data         jsonb       NOT NULL,           -- the Vacancy object
   search_text  text        NOT NULL,           -- what gets embedded and full-text indexed
-  -- 1024 = bge-m3 (multilingual: RO/RU/EN). Change it if you pick another embedding model.
-  embedding    vector(1024),
+  -- 1536 = OpenAI text-embedding-3-small (handles RO/RU/EN). Change it together with src/models.ts.
+  embedding    vector(1536),
   fts          tsvector GENERATED ALWAYS AS (to_tsvector('simple', search_text)) STORED,
   extracted_at timestamptz NOT NULL DEFAULT now(),
   PRIMARY KEY (source, source_id),

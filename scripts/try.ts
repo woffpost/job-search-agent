@@ -1,9 +1,12 @@
-// Sandbox: npm run try. Run each step here before wiring it into the pipeline.
+// Sandbox: npm run try. Extract a few live postings and print the result.
+import { extractVacancy } from "../src/extract/extract.ts";
 import { fetchHorecajob } from "../src/sources/horecajob.ts";
 
+const n = Number(process.argv[2] ?? 3);
 const postings = await fetchHorecajob("ru");
-console.log(`horecajob: ${postings.length} postings`);
-for (const p of postings.slice(0, 10)) {
-  const s = p.baseSalary?.value;
-  console.log(`- ${p.title} · ${p.hiringOrganization.name} · ${p.jobLocation?.address?.addressLocality ?? "?"} · ${s?.minValue ?? "?"}–${s?.maxValue ?? "?"} ${p.baseSalary?.currency ?? ""}`);
+for (const p of postings.slice(0, n)) {
+  const t = Date.now();
+  const { vacancy, usage } = await extractVacancy(p);
+  console.log(`\n# ${p.title} (${Date.now() - t} ms, ${usage.inputTokens}→${usage.outputTokens} tokens)`);
+  console.log(JSON.stringify(vacancy, null, 2));
 }

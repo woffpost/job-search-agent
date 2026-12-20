@@ -14,9 +14,14 @@
     "worker": "tsx --env-file-if-exists=.env src/ingest/worker.ts",
     "mcp": "tsx --env-file-if-exists=.env src/mcp/server.ts",
     "try": "tsx --env-file-if-exists=.env scripts/try.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "search": "tsx --env-file-if-exists=.env scripts/search.ts",
+    "match": "tsx --env-file-if-exists=.env scripts/match.ts",
+    "eval": "tsx --env-file-if-exists=.env evals/run.ts",
+    "test": "vitest run"
   },
   "dependencies": {
+    "@ai-sdk/openai": "^4.0.141",
     "@modelcontextprotocol/sdk": "^1.32.3",
     "ai": "^7.1.15",
     "pg": "^8.23.1",
@@ -27,6 +32,7 @@
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "tsx": "^4.23.16",
-    "typescript": "^7.1.2"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
